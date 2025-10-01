@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>to-do list</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+
+    <!-- <h1 id="judul">judul</h1>
+    <button id="ubahteks">Ubah</button> -->
+
+
+    <header class="bg-white shadow-sm p-4 rounded-md text-center mb-6">
+        <h1 class="text-2xl font-bold text-red-400">Web catatan sederhana</h1>
+        <p id="tanggalsekarang" class="text-sm text-gray-600 mt-2"></p>
+    </header>
+
+    <div class="bg-white shadow-md p-6 max-w-md mx-auto mt-10">
+        <h2 class="text-xl font-semibold text-blue-600">NAMA</h2>
+
+        <div class="flex items-center gap-2 mb-4">
+            <input type="text" id="namainput" placeholder="Tulis nama" class="flex-grow px-4 py-2 border border-gray-300 rounded-md 
+            focus:outline-none focus:ring-2 focus:ring-green-400" />
+
+        <button id="tombolsapa" class="bg-blue-500 text-white px-4 py-2 rounded-md hover:bg-blue-600 transition">Hai
+        </button>
+        </div>
+
+        <p id="hasilsapa" class="text-sm font-medium text-gray-600"></p>
+    </div>
+
+    <hr>
+
+    <div class="bg-white shadow-md rounded-md p-6 max-w-md mx-auto mt-8">
+        <h2 class="text-xl font-semibold text-blue-600 mb-4">list tugas kamu</h2>
+
+        <div class="flex items-center gap-2 mb-4">
+        <input type="text" id="taskinput" class="flex-grow px-4 py-2 border border-gray-300 rounded-md 
+        focus:outline-none focus:ring-2 focus:ring-green-400" placeholder="list tugas">
+
+        <button id="tambahBtn" class="bg-green-500 text-white px-4 py-2 rounded-md hover:bg-green-700 transition">Tambah
+        </button>
+        </div>
+
+        <ul id="tasklist" class="space-y-2"></ul>
+            <button id="hapusSemua" class="mt-4 bg-red-500 text-white px-4 py-2 rounded-md hover:bg-red-600 transition">HapusSemua</button>
+    </div>
+
+
+    <script src="main.js"> </script>
+</body>
+</html>
